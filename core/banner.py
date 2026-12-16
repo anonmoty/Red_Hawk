@@ -133,7 +133,8 @@ BANNERS = [
 # ============ MAIN SHOW BANNER FUNCTION ============
 def show_banner():
     # 1. Hacker Voice Initialization
-    speak("initializing red hawk osint framework. welcome operator maxod.")
+    speak("initializing red hawk osint framework. welcome  our platform.")
+    speak("initializing red hawk osint framework. Maxod is owner this tool.")
     
     # 2. Clear Terminal
     os.system('cls' if os.name == 'nt' else 'clear')
